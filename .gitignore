@@ -1,0 +1,7 @@
+node_modules/
+.env
+cookies.txt
+*.log
+*.m4a
+*.webm
+Lavalink.jar
